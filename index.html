@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Best agency</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- this si the home section (hero section) -->
+    <div
+      style="
+        background-image: linear-gradient(
+            rgba(0, 0, 0, 0.5),
+            rgba(0, 0, 0, 0.5)
+          ),
+          url(./assets/background\ home.jpg);
+      "
+      class="h-screen bg-top bg-cover relative"
+    >
+      <nav
+        class="text-white flex justify-between items-center py-3 absolute top-6 right-10 left-10"
+      >
+        <h1 class="text-2xl font-semibold">
+          BEST <span class="text-sky-500">AGENCY</span>
+        </h1>
+        <ul class="flex flex-row gap-10 font-semibold hidden lg:flex">
+          <li class="text-white hover:text-sky-500 cursor-pointer">Home</li>
+          <li class="text-white hover:text-sky-500 cursor-pointer">Services</li>
+          <li class="text-white hover:text-sky-500 cursor-pointer">
+            Destination
+          </li>
+        </ul>
+        <button
+          class="border-2 py-1 px-8 rounded-full font-semibold text-white border-white hover:text-sky-500 hover:border-sky-500 cursor-pointuer"
+        >
+          Contact
+        </button>
+      </nav>
+      <div
+        class="flex flex-col justify-center items-center gap-4 h-full text-white"
+      >
+        <h1 class="text-4xl lg:text-6xl font-semibold text-center">
+          Chose a Country For Your <br />
+          Next Adventure
+        </h1>
+        <p>From local espaces to far -flung Adventures</p>
+        <div class="relative">
+          <input
+            type="search"
+            class="bg-white text-black outline-none py-3 px-4 rounded-full w-80 lg:w-120"
+            placeholder="Search For Destination ..."
+          />
+          <div class="bg-sky-500 absolute right-2 top-1 h-10 w-10 flex items-center justify-center rounded-full"><i class="fa-solid fa-arrow-right"></i></div>
+        </div>
+      </div>
+    </div>
+    <!-- destination section -->
+    <div class="p-10 flex flex-col gap-10">
+      <div class="flex flex-col items-center justify-center text-center gap-2">
+        <h1 class="text-4xl font-semibold">Our Destination</h1>
+        <p>Try a variety of benefits when using our services</p>
+      </div>
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6"
+      >
+        <div class="flex flex-col bg-white shadow-lg rounded-xl">
+          <div>
+            <img
+              src="assets/dubai.jpg"
+              alt="dubai"
+              class="h-60 w-full object-cover rounded-t-xl"
+            />
+          </div>
+          <div class="p-4 flex flex-col gap-2">
+            <div>
+              <h2 class="text-xl font-semibold">Dubai</h2>
+              <p><span class="font-semibold">540$</span> / person</p>
+            </div>
+            <div class="flex justify-between">
+              <p><i class="fa-solid fa-clock text-sky-500"></i> 10 days</p>
+              <button
+                class="bg-sky-500 py-1 px-3 text-white rounded-full cursor-pointer"
+              >
+                Book Now <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-col bg-white shadow-lg rounded-xl">
+          <div>
+            <img
+              src="assets/dubai.jpg"
+              alt="dubai"
+              class="h-60 w-full object-cover rounded-t-xl"
+            />
+          </div>
+          <div class="p-4 flex flex-col gap-2">
+            <div>
+              <h2 class="text-xl font-semibold">Dubai</h2>
+              <p><span class="font-semibold">540$</span> / person</p>
+            </div>
+            <div class="flex justify-between">
+              <p><i class="fa-solid fa-clock text-sky-500"></i> 10 days</p>
+              <button
+                class="bg-sky-500 py-1 px-3 text-white rounded-full cursor-pointer"
+              >
+                Book Now <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-col bg-white shadow-lg rounded-xl">
+          <div>
+            <img
+              src="assets/dubai.jpg"
+              alt="dubai"
+              class="h-60 w-full object-cover rounded-t-xl"
+            />
+          </div>
+          <div class="p-4 flex flex-col gap-2">
+            <div>
+              <h2 class="text-xl font-semibold">Dubai</h2>
+              <p><span class="font-semibold">540$</span> / person</p>
+            </div>
+            <div class="flex justify-between">
+              <p><i class="fa-solid fa-clock text-sky-500"></i> 10 days</p>
+              <button
+                class="bg-sky-500 py-1 px-3 text-white rounded-full cursor-pointer"
+              >
+                Book Now <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-col bg-white shadow-lg rounded-xl">
+          <div>
+            <img
+              src="assets/dubai.jpg"
+              alt="dubai"
+              class="h-60 w-full object-cover rounded-t-xl"
+            />
+          </div>
+          <div class="p-4 flex flex-col gap-2">
+            <div>
+              <h2 class="text-xl font-semibold">Dubai</h2>
+              <p><span class="font-semibold">540$</span> / person</p>
+            </div>
+            <div class="flex justify-between">
+              <p><i class="fa-solid fa-clock text-sky-500"></i> 10 days</p>
+              <button
+                class="bg-sky-500 py-1 px-3 text-white rounded-full cursor-pointer"
+              >
+                Book Now <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- services section -->
+    <div class="p-10 flex flex-col gap-10">
+      <div class="flex flex-col items-center justify-center text-center gap-2">
+        <h1 class="text-4xl font-semibold">Our Services</h1>
+        <p>Try a variety of benefits when using our services</p>
+      </div>
+      <div
+        class="grid grid-coldivs-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6"
+      >
+        <div
+          class="flex flex-col gap-2 justify-center items-center text-center bg-white shadow-lg p-4 rounded-xl"
+        >
+          <i class="fa-solid fa-flag text-8xl text-sky-500"></i>
+          <h3 class="text-2xl font-semibold">Tailored trid planning</h3>
+          <p class="text-black/50">
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sit
+            inventore nemo, asperiores possimus recusandae excepturi.
+          </p>
+        </div>
+        <div
+          class="flex flex-col gap-2 justify-center items-center text-center bg-white shadow-lg p-4 rounded-xl"
+        >
+          <i class="fa-solid fa-flag text-8xl text-sky-500"></i>
+          <h3 class="text-2xl font-semibold">Tailored trid planning</h3>
+          <p class="text-black/50">
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sit
+            inventore nemo, asperiores possimus recusandae excepturi.
+          </p>
+        </div>
+        <div
+          class="flex flex-col gap-2 justify-center items-center text-center bg-white shadow-lg p-4 rounded-xl"
+        >
+          <i class="fa-solid fa-flag text-8xl text-sky-500"></i>
+          <h3 class="text-2xl font-semibold">Tailored trid planning</h3>
+          <p class="text-black/50">
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sit
+            inventore nemo, asperiores possimus recusandae excepturi.
+          </p>
+        </div>
+        <div
+          class="flex flex-col gap-2 justify-center items-center text-center bg-white shadow-lg p-4 rounded-xl"
+        >
+          <i class="fa-solid fa-flag text-8xl text-sky-500"></i>
+          <h3 class="text-2xl font-semibold">Tailored trid planning</h3>
+          <p class="text-black/50">
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sit
+            inventore nemo, asperiores possimus recusandae excepturi.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="p-10 flex items-center justify-center">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3205.7834216369515!2d6.714909899999991!3d36.53521910000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12f199000375df25%3A0x1f8c0190b29cb97f!2sGOAT%20STORE!5e0!3m2!1sar!2sdz!4v1761839870035!5m2!1sar!2sdz"
+        width="800"
+        height="450"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        class="rounded-xl"
+      ></iframe>
+    </div>
+    <!-- footer sec -->
+    <div class="bg-sky-500 text-white text-center font-semibold p-6">
+      <p>
+        <i class="fa-solid fa-copyright"></i>
+        All Right Reserved To Best Agency
+      </p>
+    </div>
+  </body>
+</html>
